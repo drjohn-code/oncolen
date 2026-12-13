@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: "About" };
 export default function AboutPage() {
   return (
     <section className="py-16">
-      <h1 className="text-3xl font-semibold tracking-tight">About {site.name}</h1>
+      <h1 className="text-4xl sm:text-6xl">About {site.name}</h1>
       <p className="mt-4 max-w-2xl text-foreground/80">{site.description}</p>
     </section>
   );

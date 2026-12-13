@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { companies, getCompany } from "@/content/companies";
 
+// Every company page is fully prerendered, so there is no loading state to stream.
+export const ensureStatic = "navigation";
+export const instant = false;
+
 export function generateStaticParams() {
   return companies.map(({ slug }) => ({ slug }));
 }
@@ -21,8 +25,8 @@ export default async function CompanyPage({
 
   return (
     <section className="py-16">
-      <p className="text-sm text-foreground/60">{company.focus}</p>
-      <h1 className="mt-1 text-3xl font-semibold tracking-tight">{company.name}</h1>
+      <p className="eyebrow">{company.focus}</p>
+      <h1 className="mt-4 text-4xl sm:text-6xl">{company.name}</h1>
       <p className="mt-4 max-w-2xl text-foreground/80">{company.summary}</p>
       <a href={company.url} className="mt-6 inline-block underline">
         Visit {company.name}

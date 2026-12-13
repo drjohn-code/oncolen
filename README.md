@@ -24,5 +24,5 @@ Also: `npm run build`, `npm run lint`.
 | `src/components/` | `layout/`, `sections/`, `ui/` |
 | `src/content/companies.ts` | Company data. Add a company here. |
 | `src/lib/site.ts` | Site name, URL, description, navigation |
-| `public/` | `brand/` (logos), `images/` |
+| `public/` | `brand/` (logos: full, mark, small mark), `images/` |
 | `docs/` | Project notes |
